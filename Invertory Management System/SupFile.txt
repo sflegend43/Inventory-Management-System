@@ -1,0 +1,5 @@
+Transaction_Details
+ID: Sup.101  ---  Action: Registered as electronics Supplier
+ID: Sup.102  ---  Action: Registered as grocery Supplier 
+ID: Sup.103  ---  Action: Registered as clothing Supplier
+ID: Sup.104  ---  Action: Registered as watches Supplier

@@ -1,0 +1,30 @@
+ID: Sup.101  ---  Action: Registered as electronics Supplier
+ID: Sup.102  ---  Action: Registered as grocery Supplier 
+ID: Sup.103  ---  Action: Registered as clothing Supplier
+ID: Sup.104  ---  Action: Registered as watches Supplier
+ID: ELEC.1  ---  Action: Dell Laptops added.
+ID: ELEC.2  ---  Action: HP PCs added
+ID: Known  ---  Action: Sony chips added
+ID: WATCH-01  ---  Action: Apple smartwatches added
+ID: WATCH-01  ---  Action: Apple smartwatches added
+ID: GROC.1  ---  Action: Milky ice cream added
+ID: GRO.2  ---  Action: Dry food added
+ID: CLOTH.1  ---  Action: Cotton cloth added
+ID: 145  ---  Action: Nike Electronic added
+ID: Known  ---  Action: Qwerty Fragile Electronic added
+ID: 741  ---  Action: Asdf smart watch added
+ID: 56  ---  Action: Grocery ID 56 Perishable Grocery added
+ID: Sup.101  ---  Action: Registered as electronics Supplier
+ID: Sup.102  ---  Action: Registered as grocery Supplier 
+ID: Sup.103  ---  Action: Registered as clothing Supplier
+ID: Sup.104  ---  Action: Registered as watches Supplier
+ID: ELEC.1  ---  Action: Dell Laptops added.
+ID: ELEC.2  ---  Action: HP PCs added
+ID: Known  ---  Action: Sony chips added
+ID: WATCH-01  ---  Action: Apple smartwatches added
+ID: WATCH-01  ---  Action: Apple smartwatches added
+ID: GROC.1  ---  Action: Milky ice cream added
+ID: GRO.2  ---  Action: Dry food added
+ID: CLOTH.1  ---  Action: Cotton cloth added
+ID: 786  ---  Action: Dell Electronic added
+ID: Pk123  ---  Action: Clothing ID Pk123 added

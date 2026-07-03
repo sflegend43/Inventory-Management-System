@@ -1,0 +1,10 @@
+Aisle_ID Product_ID Price Quantity Total
+AisleNo.1 ELEC.1 85000 12 1.02e+006
+AisleNo.1 ELEC.2 145000 8 1.16e+006
+AisleNo.1 Known 0 0 0
+AisleNo.1 WATCH-01 19500 15 292500
+AisleNo.1 786 400 3 1200
+AisleNo.2 GROC.1 450 3 1350
+AisleNo.2 GRO.2 120 50 6000
+AisleNo.3 CLOTH.1 3500 22 77000
+AisleNo.3 Pk123 900 2 1800
